@@ -2,6 +2,8 @@
 
 Tugas mata kuliah Information Retrieval. Membangun mesin pencari sederhana untuk artikel jurnal ilmu perpustakaan berbahasa Indonesia, lalu mengevaluasinya dengan penilaian relevansi manual.
 
+Dikerjakan secara individual sebagai bagian dari tugas kelompok; versi yang digunakan kelompok dapat berbeda.
+
 ## Isi notebook
 
 1. **Muat data**: 7.542 artikel dari dataset Zenodo, disaring menjadi 5.890 artikel yang memiliki judul dan abstrak lengkap. Judul dan abstrak berbahasa Inggris atau Melayu diterjemahkan ke bahasa Indonesia.
